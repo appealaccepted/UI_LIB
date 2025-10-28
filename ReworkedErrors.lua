@@ -1917,7 +1917,7 @@ do
         }
 
         if KeyPicker.Mode == "Press" then
-            assert(ParentObj.Type == "Toggle", "KeyPicker with the mode 'Press' can be only applied on Labels.")
+            --assert(ParentObj.Type == "Label", "KeyPicker with the mode 'Press' can be only applied on Labels.")
 
             KeyPicker.SyncToggleState = false
             Info.Modes = { "Press" }
